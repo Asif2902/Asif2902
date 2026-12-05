@@ -1,84 +1,27 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Asif%20Iqbal&fontSize=70&fontAlignY=38&desc=Web3%20%2B%20AI%20%2B%20Developer%20Tools&descAlignY=58&color=0:020617,50:0f172a,100:1d4ed8&fontColor=f8fafc&descColor=93c5fd&animation=fadeIn" width="100%" alt="Asif Iqbal" />
-</div>
+# Asif Iqbal
 
-<div align="center">
-  <a href="https://0xasif.me"><img src="https://img.shields.io/badge/Portfolio-0xasif.me-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://github.com/Asif2902?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://t.me/OxAsif"><img src="https://img.shields.io/badge/Telegram-OxAsif-229ED9?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://x.com/0xAsif_eth"><img src="https://img.shields.io/badge/X-0xAsif__eth-020617?style=for-the-badge&logo=x&logoColor=white" /></a>
-</div>
+Founder and principal engineer of [AchSwap](https://trade.achswap.app/), a DEX aggregator on Arc Mainnet. I design the system and write the core. The case studies are on [0xasif.me](https://0xasif.me/).
 
-## / whoami
+[Portfolio](https://0xasif.me/) · [AchSwap](https://trade.achswap.app/) · [Docs](https://docs.achswap.app/) · [npm](https://www.npmjs.com/org/achswap)
 
-```text
-$ asif --building
-> Blockchain infrastructure
-> Artificial intelligence
-> Mobile-first developer tools
-> Agent systems and market automation
+## Selected work
 
-$ asif --location
-> Open source, on-chain, everywhere
-```
+| Project | What it is | Where to check |
+| --- | --- | --- |
+| **AchSwap** | DEX aggregator on Arc Mainnet. Pricing is off chain. Settlement is on chain. | [App](https://trade.achswap.app/) · [Docs](https://docs.achswap.app/) · [GitHub](https://github.com/achswap) |
+| **Achswap MCP** | Local signer for AI agents. The key stays on the machine. The default network is Arc Testnet, not Arc Mainnet. | [npm](https://www.npmjs.com/package/@achswap/mcp-sdk) · [GitHub](https://github.com/Asif2902/Achswap-mcp) |
+| **A Dev Studio** | Android IDE with a code editor, terminals, Git, and a bundled Node, npm, and Python runtime. The repository is MobileIDE. | [Site](https://www.getadev.tech) · [GitHub](https://github.com/Asif2902/MobileIDE) |
+| **WardGate** | Non-custodial payment firewall for AI agents. Live on the QDay Aevum testnet only. | [Site](https://wardgate.vercel.app/) · [GitHub](https://github.com/Asif2902/WardGate) |
+| **FairBatch** | Uniform-price batch exchange written in Fe. Live on Ethereum Sepolia. | [Site](https://app.fairbatch.xyz/) · [GitHub](https://github.com/Asif2902/FairBatch) |
+| **Ach Agent** | BNB Chain trading agent. It prepares an unsigned transaction. The wallet signs. The screen in the repository is not hosted. | [GitHub](https://github.com/Asif2902/ach-agent) |
+| **AchLLM** | A phone-sized language-model design. Untrained. No checkpoint in the repository. | [GitHub](https://github.com/Asif2902/AsifLlm) |
 
-I build across the stack and ship experimental systems where protocols,
-models, and developer experience meet.
+Also [Stabilifps](https://github.com/Asif2902/stabilifps), a Fabric mod that steadies frame time.
 
----
+## Contact
 
-## Featured systems
+[0x7asif@gmail.com](mailto:0x7asif@gmail.com) · [asif@achswap.app](mailto:asif@achswap.app)
 
-| Project | Purpose |
-|---|---|
-| [**AchSwap**](https://github.com/achswap) | Decentralized exchange and token ecosystem |
-| [**MobileIDE**](https://github.com/Asif2902/MobileIDE) | JavaScript and React development from a phone |
-| [**AsifLlm**](https://github.com/Asif2902/AsifLlm) | Phone-native sparse language model experiments |
-| [**Ach Agent**](https://github.com/Asif2902/ach-agent) | BNB Chain market intelligence and liquidity routing |
-| [**FairBatch**](https://github.com/Asif2902/FairBatch) | Fair and practical batch processing for TypeScript |
-| [**Stabilifps**](https://github.com/Asif2902/stabilifps) | Frame-time stability for Minecraft Fabric |
+[X @0xAsif_eth](https://x.com/0xAsif_eth) · [Telegram @OxAsif](https://t.me/OxAsif) · [Discord @_0xasif](https://discord.gg/hDRcJRVY)
 
----
-
-## Live profile telemetry
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Asif2902&show_icons=true&include_all_commits=true&hide_border=true&bg_color=020617&title_color=60a5fa&icon_color=f59e0b&text_color=cbd5e1&ring_color=2563eb&rank_icon=github" />
-    <img height="170" src="https://github-readme-stats.shion.dev/api?username=Asif2902&show_icons=true&include_all_commits=true&hide_border=true&title_color=2563eb&icon_color=f59e0b&text_color=475569&rank_icon=github" alt="GitHub profile telemetry" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Asif2902&layout=compact&langs_count=10&hide_border=true&bg_color=020617&title_color=60a5fa&text_color=cbd5e1" />
-    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Asif2902&layout=compact&langs_count=10&hide_border=true&title_color=2563eb&text_color=475569" alt="Most-used languages" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=Asif2902&hide_border=true&background=020617&ring=2563eb&fire=f59e0b&currStreakLabel=60a5fa&sideLabels=cbd5e1&dates=64748b&currStreakNum=f8fafc&sideNums=f8fafc" />
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=Asif2902&hide_border=true&ring=2563eb&fire=f59e0b&currStreakLabel=2563eb" alt="GitHub streak" />
-  </picture>
-</div>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Asif2902&bg_color=020617&color=cbd5e1&line=2563eb&point=f59e0b&area=true&hide_border=true&custom_title=Asif's%20GitHub%20Activity" alt="GitHub activity graph" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asif2902&theme=github_dark" alt="Repository and contribution timeline" />
-</div>
-
----
-
-## Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,pytorch,cpp,rust,solidity,java,git,github,linux&perline=7" alt="Languages and tools" />
-</div>
-
----
-
-## Connect
-
-`Telegram` [OxAsif](https://t.me/OxAsif) &nbsp;·&nbsp;
-`X` [0xAsif_eth](https://x.com/0xAsif_eth) &nbsp;·&nbsp;
-`Discord` `_0xasif` &nbsp;·&nbsp;
-`Community` [discord.gg/hDRcJRVY](https://discord.gg/hDRcJRVY) &nbsp;·&nbsp;
-`Email` [adib9710@gmail.com](mailto:adib9710@gmail.com)
+The Discord link is a profile invite, not a server.
