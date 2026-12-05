@@ -44,12 +44,12 @@ models, and developer experience meet.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Asif2902&show_icons=true&include_all_commits=true&hide_border=true&bg_color=020617&title_color=60a5fa&icon_color=f59e0b&text_color=cbd5e1&ring_color=2563eb&rank_icon=github" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Asif2902&show_icons=true&include_all_commits=true&hide_border=true&title_color=2563eb&icon_color=f59e0b&text_color=475569&rank_icon=github" alt="GitHub profile telemetry" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Asif2902&show_icons=true&include_all_commits=true&hide_border=true&bg_color=020617&title_color=60a5fa&icon_color=f59e0b&text_color=cbd5e1&ring_color=2563eb&rank_icon=github" />
+    <img height="170" src="https://github-readme-stats.shion.dev/api?username=Asif2902&show_icons=true&include_all_commits=true&hide_border=true&title_color=2563eb&icon_color=f59e0b&text_color=475569&rank_icon=github" alt="GitHub profile telemetry" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Asif2902&layout=compact&langs_count=10&hide_border=true&bg_color=020617&title_color=60a5fa&text_color=cbd5e1" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asif2902&layout=compact&langs_count=10&hide_border=true&title_color=2563eb&text_color=475569" alt="Most-used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Asif2902&layout=compact&langs_count=10&hide_border=true&bg_color=020617&title_color=60a5fa&text_color=cbd5e1" />
+    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Asif2902&layout=compact&langs_count=10&hide_border=true&title_color=2563eb&text_color=475569" alt="Most-used languages" />
   </picture>
 </div>
 
@@ -61,7 +61,7 @@ models, and developer experience meet.
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=Asif2902&bg_color=020617&color=cbd5e1&line=2563eb&point=f59e0b&area=true&hide_border=true&custom_title=Asif's%20GitHub%20Activity" alt="GitHub activity graph" />
+  <img width="49%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Asif2902&bg_color=020617&color=cbd5e1&line=2563eb&point=f59e0b&area=true&hide_border=true&custom_title=Asif's%20GitHub%20Activity" alt="GitHub activity graph" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asif2902&theme=github_dark" alt="Repository and contribution timeline" />
 </div>
 
